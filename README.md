@@ -5,8 +5,6 @@
 
 <br />
 
-I'm a self-taught developer from the United States 🇺🇸
-
 **About me**
 
 - 💻 Passionate about low-level development and reverse engineering.
