@@ -27,13 +27,6 @@
   <code><img height="20" alt="Lua" src="https://raw.githubusercontent.com/github/explore/main/topics/lua/lua.png"></code>
 </p>
 
-<br />
-
-<p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=Misd1rected&show_icons=true&include_all_commits=true&theme=transparent&hide_border=true" alt="GitHub Stats" />
-  <img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Misd1rected&layout=compact&theme=transparent&hide_border=true" alt="Top Languages" />
-</p>
-
 <h4 align="center">Top Repositories</h4>
 
 <p align="center">
